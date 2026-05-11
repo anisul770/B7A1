@@ -17,8 +17,7 @@ Errors may appear only at runtime
 
 `Example:`
 ```typescript
-let data: any = "hello";
-
+const data: any = "hello";
 data.push(1);
 ```
 
@@ -32,11 +31,10 @@ But unlike any, *TypeScript* forces you to check the type first.
 
 `Example:`
 ```typescript
-let data: unknown = "hello";
-
-data.toUpperCase();
+const data: unknown = "hello";
+data.length;
 ```
-This gives an error. Even though `toUpperCase()` is correct for strings, TypeScript does not know if data is really a string.
+This gives an error. Even though `length` is correct for strings, TypeScript does not know if data is really a string.
 
 So first we must check the type and here comes the concept `Type Narrowing`
 
